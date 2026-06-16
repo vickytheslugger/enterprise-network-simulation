@@ -25,3 +25,8 @@ Inter-VLAN Routing
 "Without the router, VLANs can't talk to each other by design. Inter-VLAN routing is what allows traffic to cross from one VLAN to another — the router receives the packet, checks its routing table, and forwards it to the correct subinterface."
 
 "Overall this project simulates how a small company would segment and secure its internal network — separating departments, restricting lateral movement between sensitive teams, and isolating public-facing services in a DMZ. The same principles apply in real enterprise environments, just with dedicated firewalls instead of a single router."
+PC0 (IT) <img width="447" height="981" alt="image" src="https://github.com/user-attachments/assets/7d1b889b-964e-469e-90b4-d318fb7fdc79" />
+PC1 (HR) <img width="447" height="901" alt="image" src="https://github.com/user-attachments/assets/7529bdf6-35e3-42de-9b7e-a48d7fcfa668" />
+PC2 (FINANCE) <img width="453" height="872" alt="image" src="https://github.com/user-attachments/assets/3833063e-0b81-4c77-bc8e-256a6c05096b" />
+SERVER <img width="473" height="898" alt="image" src="https://github.com/user-attachments/assets/2474644f-2d60-4365-8c70-eeef4cc09145" />
+
